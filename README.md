@@ -17,7 +17,7 @@ Laboratory documentation and outputs for **IT 123: System Administration and Mai
 | **Week 6** | Network Configuration and Management in Linux | [`Week6/Bolo_DeGuzman_Lab_Week6.pdf`](Week6/Bolo_DeGuzman_Lab_Week6.pdf) |
 | **Week 7** | Configuring and Securing Network Services (BIND9, DHCP, Apache2, vsftpd, UFW) | [`Week7/Bolo_DeGuzman_Lab_Week7.pdf`](Week7/Bolo_DeGuzman_Lab_Week7.pdf) |
 | **Week 10** | Firewall and VPN Configuration (Windows OS) | [`Week10/Bolo_DeGuzman_Lab_Week10.pdf`](Week10/Bolo_DeGuzman_Lab_Week10.pdf) |
-| **Week 18** | Laboratory Compilation (Weeks 4, 6, 7, and 10 in one PDF) | [`Week18/Bolo_DeGuzman_Lab_Compilation.pdf`](Week18/Bolo_DeGuzman_Lab_Compilation.pdf) |
+| **Week 18** | Laboratory Compilation (Weeks 1 to 4, 6, 7, and 10 in one PDF) | [`Week18/Bolo_DeGuzman_Lab_Compilation.pdf`](Week18/Bolo_DeGuzman_Lab_Compilation.pdf) |
 
 ---
 
